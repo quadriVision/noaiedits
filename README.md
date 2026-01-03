@@ -1,2 +1,8 @@
-# noaiedits
-A website that converts images into GIFs to disable Grok's "Edit image" button
+# <a>Online version</a>
+
+# How to install
+- Make sure you have npm installed<br>
+- Download the source code<br>
+- Type "npm i"<br>
+- Type "npm run dev"<br>
+- Done!
